@@ -16,3 +16,7 @@ Stosować razem z zasadami [Kierunku wizualnego FB/IG](../../README.md#kierunek-
 | [08](08-image(20261222-065956).webp) | Makra w Excelu są nieodwracalne? Nie zawsze | `f71c68aea63154d9cccb6fa2316bb1a21b22db7c96e8d721b05bff57286a2e89` |
 | [09](09-image(20261222-070002).webp) | Automatyzacja nie zawsze znaczy «więcej automatu» | `7849455fb6a864283e557ebb849e1f49a8308b78ebc679b20c287420bc04115f` |
 | [10](10-image(20261222-070013).webp) | AI jako partner, nie autopilot | `3f882e4e94ad9c383d4b961d8b3054e7f085a8af9cdd11a1f3657cdcf6a165ab` |
+
+## Kolejne zatwierdzone kompozycje
+
+- [PUB-044/045 — Nowy rok. Nowe możliwości.](../ExcelForge_PUB-044_2027.png) — świadoma, okazjonalna ewolucja: dynamiczna perspektywa i czteromodułowa brama, czterokolorowe 2027, kanoniczne logo, standardowa stopka z piktogramami. PNG SHA-256 `b3032fcb72e5688c74af706ad3aa6a158b136ba31b22aa54c09050830d29d5d1`; [źródło SVG](../ExcelForge_PUB-044_2027.svg). Zatwierdzona kompozycja, publikacja zaplanowana; nie zastępuje bazowego standardu.
