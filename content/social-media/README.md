@@ -116,6 +116,7 @@ zatwierdzonego posta nr 1.
 - **Format finalny:** zawsze kwadrat `1:1`, docelowo `1080 × 1080 px`.
   Wariant panoramiczny może służyć wyłącznie jako szkic roboczy, nigdy jako
   finalny asset do publikacji.
+- **Plik do publikacji:** właściciel otrzymuje wyłącznie finalny PNG 1080 × 1080 dla FB/IG/LI-F. SVG zachowujemy w archiwum jako źródło składu do ewentualnej edycji; nie przekazujemy go rutynowo do publikacji. SVG może zawierać osadzoną grafikę rastrową i nie musi być w pełni wektorowy.
 - **Wzorzec referencyjny:** post nr 1,
   `assets/PUB-001_PUB-002_pl_czym-jest-excelforge.svg`, jest visual baseline
   dla skali nagłówków, marginesów, brandingu, gęstości informacji i
