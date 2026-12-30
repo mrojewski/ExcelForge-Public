@@ -20,3 +20,5 @@ Stosować razem z zasadami [Kierunku wizualnego FB/IG](../../README.md#kierunek-
 ## Kolejne zatwierdzone kompozycje
 
 - [PUB-044/045 — Nowy rok. Nowe możliwości.](../ExcelForge_PUB-044_2027.png) — świadoma, okazjonalna ewolucja: dynamiczna perspektywa i czteromodułowa brama, czterokolorowe 2027, kanoniczne logo, standardowa stopka z piktogramami. PNG SHA-256 `b3032fcb72e5688c74af706ad3aa6a158b136ba31b22aa54c09050830d29d5d1`; [źródło SVG](../ExcelForge_PUB-044_2027.svg). Zatwierdzona kompozycja, publikacja zaplanowana; nie zastępuje bazowego standardu.
+
+- [PUB-061/062 — Ilość wykonanej pracy nie zawsze jest miarą postępu.](../ExcelForge_PUB-061_Postep.png) — minimalistyczny motyw dwóch dróg i jednego celu, kanoniczne logo i stopka z trzema piktogramami. PNG SHA-256 `2310c1b3fe768c4b037517c2e40fe61438097a3b94549906aa2720a53a079c2b`; [źródło SVG](../ExcelForge_PUB-061_Postep.svg). Zatwierdzona kompozycja, publikacja zaplanowana.
